@@ -60,6 +60,18 @@ static partial class Tests
         Sparkline.Range(new List<double>(), out lo, out hi); Check(lo == 0 && hi == 100, "trend: axis without a score");
     }
 
+    // Windows and Form.Size do not let a window grow beyond the screen. Build servers have a small one, so the test lifts that limit for its window.
+    sealed class AnySize : NativeWindow
+    {
+        [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool SetWindowPos(IntPtr h, IntPtr after, int x, int y, int w, int t, uint flags);
+        public static void Set(Form f, int w, int h) { AnySize a = new AnySize(); a.AssignHandle(f.Handle); try { SetWindowPos(f.Handle, IntPtr.Zero, 0, 0, w, h, 0x16); } finally { a.ReleaseHandle(); } }   // no move, no z-order, no activation
+        protected override void WndProc(ref Message m)
+        {
+            base.WndProc(ref m); if (m.Msg != 0x24) return;   // WM_GETMINMAXINFO: ptMaxTrackSize is the fifth of five points
+            System.Runtime.InteropServices.Marshal.WriteInt32(m.LParam, 32, 20000); System.Runtime.InteropServices.Marshal.WriteInt32(m.LParam, 36, 20000);
+        }
+    }
+
     // Opens the real window off the screen and looks at every page: no text cut off, nothing outside its area.
     static void LayoutTests(string raw)
     {
@@ -69,8 +81,8 @@ static partial class Tests
             foreach (Size size in new Size[] { new Size(1480, 920), new Size(1306, 830), new Size(1000, 660) })
                 using (MainForm f = new MainForm(null, false))
                 {
-                    f.StartPosition = FormStartPosition.Manual; f.ShowInTaskbar = false; f.WindowState = FormWindowState.Normal; f.MinimumSize = Size.Empty; f.Location = new Point(-9000, -9000); f.Show(); f.Size = new Size(Dpi.S(size.Width), Dpi.S(size.Height));
-                    string at = size.Width + "x" + size.Height + " at " + Dpi.Factor * 100 + "%: "; if (f.Width != Dpi.S(size.Width)) { Console.WriteLine("SKIP  layout " + at + "this screen does not allow the size"); continue; }
+                    f.StartPosition = FormStartPosition.Manual; f.ShowInTaskbar = false; f.WindowState = FormWindowState.Normal; f.MinimumSize = Size.Empty; f.Location = new Point(-9000, -9000); f.Show(); AnySize.Set(f, Dpi.S(size.Width), Dpi.S(size.Height));
+                    string at = size.Width + "x" + size.Height + " at " + Dpi.Factor * 100 + "%: "; if (f.Width != Dpi.S(size.Width) || f.Height != Dpi.S(size.Height)) { Check(false, "layout " + at + "the window did not take the size, so nothing was checked"); continue; }
                     EvalRun r = Sample(raw, DateTime.Now); ((List<EvalRun>)Member(f, "runs").GetValue(f)).Add(r); Call(f, "RefreshAll"); Call(f, "SetCurrent", r);
                     List<string> wrong = new List<string>();
                     foreach (string page in new string[] { "targets", "fleet", "dash", "explore", "checks", "compare", "changes", "harden", "baseline", "impact", "gpo", "rollout", "events", "console", "about" }) { Call(f, "ShowPage", page); Application.DoEvents(); Look(f, page, wrong); }
