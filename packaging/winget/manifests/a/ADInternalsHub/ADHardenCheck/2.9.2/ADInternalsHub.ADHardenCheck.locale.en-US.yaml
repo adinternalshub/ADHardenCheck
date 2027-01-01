@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 PackageIdentifier: ADInternalsHub.ADHardenCheck
-PackageVersion: 2.9.1
+PackageVersion: 2.9.2
 PackageLocale: en-US
 Publisher: ADInternals Hub
 PublisherUrl: https://adinternalshub.com/
@@ -29,7 +29,7 @@ Tags:
 - security-baseline
 - sysadmin
 - windows-server
-ReleaseNotesUrl: https://github.com/adinternalshub/ADHardenCheck/releases/tag/v2.9.1
+ReleaseNotesUrl: https://github.com/adinternalshub/ADHardenCheck/releases/tag/v2.9.2
 Documentations:
 - DocumentLabel: How-to guides
   DocumentUrl: https://github.com/adinternalshub/ADHardenCheck/blob/main/docs/HOWTO.md
