@@ -1,0 +1,29 @@
+# ===== Build output =====
+*.exe
+*.pdb
+[Bb]in/
+[Oo]bj/
+
+# ===== Editors =====
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# ===== Tool output - never commit real logs, reports or snapshots =====
+ADHardenCheck_*
+Snapshots/
+Logs/
+*.hcbaseline
+*.hcprofile
+*.zip
+
+# ===== Microsoft files never belong here =====
+MSHardenedPolicy*.dll
+*.mui
+
+# ===== OS =====
+Thumbs.db
+Desktop.ini
+.DS_Store

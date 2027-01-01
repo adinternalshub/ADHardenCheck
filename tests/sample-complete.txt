@@ -1,0 +1,584 @@
+C:\Windows\System32\MSHardenedPolicyEval.exe -v 
+
+		Score Hardened Policies
+
+			AuditPolicy
+				Account Lockout
+					[AuditingInformation: 0x1][BitMask: 0x0]
+				Authorization Policy Change
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Credential Validation
+					[AuditingInformation: 0x1][BitMask: 0x0]
+				Detailed File Share
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				File Share
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Group Membership
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				IPsec Driver
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				MPSSVC Rule-Level Policy Change
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Other Logon/Logoff Events
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Other Object Access Events
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Other Policy Change Events
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Plug and Play Events
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Process Creation
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Removable Storage
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Security System Extension
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				Sensitive Privilege Use
+					[AuditingInformation: 0x0][BitMask: 0x0]
+				User Account Management
+					[AuditingInformation: 0x1][BitMask: 0x0]
+			AuditPolicy Score: 0.00%	[ 0 / 17 ]
+
+			LSAPolicy
+				SeAuditPrivilege
+					[Count: 6] [SId: S-1-5-99-216390572-1995538116-3857911515-2404958512-2623887229, S-1-5-82-3876422241-1344743610-1729199087-774402673-2621913236, S-1-5-82-3006700770-424185619-1745488364-794895919-4004696415, S-1-5-82-271721585-897601226-2024613209-625570482-296978595, S-1-5-20, S-1-5-19][BitMask: 0x0]
+				SeBackupPrivilege
+					[Count: 3] [SId: S-1-5-32-551, S-1-5-32-549, S-1-5-32-544][BitMask: 0x0]
+				SeChangeNotifyPrivilege
+					[Count: 7] [SId: S-1-5-99-216390572-1995538116-3857911515-2404958512-2623887229, S-1-5-32-554, S-1-5-32-544, S-1-5-20, S-1-5-19, S-1-5-11, S-1-1-0][BitMask: 0x0]
+				SeCreateSymbolicLinkPrivilege
+					[Count: 1] [SId: S-1-5-32-544][BitMask: 0x80]
+				SeDenyBatchLogonRight
+					[Count: 0] [SID: NONE][BitMask: 0x80]
+				SeDenyInteractiveLogonRight
+					[Count: 0] [SID: NONE][BitMask: 0x80]
+				SeDenyNetworkLogonRight
+					[Count: 0] [SID: NONE][BitMask: 0x80]
+				SeDenyRemoteInteractiveLogonRight
+					[Count: 0] [SID: NONE][BitMask: 0x80]
+				SeDenyServiceLogonRight
+					[Count: 0] [SID: NONE][BitMask: 0x80]
+				SeIncreaseWorkingSetPrivilege
+					[Count: 1] [SId: S-1-5-32-545][BitMask: 0x80]
+				SeRestorePrivilege
+					[Count: 3] [SId: S-1-5-32-551, S-1-5-32-549, S-1-5-32-544][BitMask: 0x80]
+				SeShutdownPrivilege
+					[Count: 4] [SId: S-1-5-32-551, S-1-5-32-550, S-1-5-32-549, S-1-5-32-544][BitMask: 0x80]
+				SeSystemtimePrivilege
+					[Count: 3] [SId: S-1-5-32-549, S-1-5-32-544, S-1-5-19][BitMask: 0x80]
+			LSAPolicy Score: 7.69%	[ 1 / 13 ]
+
+			AppCompat
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableAPISampling
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableApplicationFootprint
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableApplicationInboxDependencyData
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableInstallTracing
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableInventory
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisablePCA
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableUAR
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\AppCompat\DisableWin32AppBackup
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			AppCompat Score: 0.00%	[ 0 / 8 ]
+
+			AuthenticationAndCredentials
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\MSAOptional
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\CredSSP\Parameters\AllowEncryptionOracle
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\KDC\Parameters\PKINITHashAlgorithmConfigurationEnabled
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\KDC\Parameters\PKINITSHA1
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\KDC\Parameters\PKINITSHA256
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\KDC\Parameters\PKINITSHA384
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\KDC\Parameters\PKINITSHA512
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters\PKINITHashAlgorithmConfigurationEnabled
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters\PKINITSHA1
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters\PKINITSHA256
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters\PKINITSHA384
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters\PKINITSHA512
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Kerberos\Parameters\SupportedEncryptionTypes
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\SAM\SamrChangeUserPasswordApiPolicy
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\MicrosoftAccount\DisableUserAuth
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\RestrictAnonymous
+					[Type: REG_DWORD][Value: 0][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\UseMachineId
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\MSV1_0\NTLMMinClientSec
+					[Type: REG_DWORD][Value: 536870912][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\MSV1_0\NTLMMinServerSec
+					[Type: REG_DWORD][Value: 536870912][BitMask: 0x0]
+			AuthenticationAndCredentials Score: 0.00%	[ 0 / 19 ]
+
+			AutoPlayAutoRunMotW
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Attachments\SaveZoneInformation
+					[Type: REG_DWORD][Value: 2][BitMask: 0x1]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoAutorun
+					[Type: REG_DWORD][Value: 1][BitMask: 0x3]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\NoDriveTypeAutoRun
+					[Type: REG_DWORD][Value: 255][BitMask: 0x7]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer\PreXPSP2ShellProtocolBehavior
+					[Type: REG_DWORD][Value: 0][BitMask: 0xf]
+				SOFTWARE\Policies\Microsoft\Windows\Explorer\DisableMotWOnInsecurePathCopy
+					[Type: REG_DWORD][Value: 0][BitMask: 0x1f]
+				SOFTWARE\Policies\Microsoft\Windows\Explorer\NoAutoplayfornonVolume
+					[Type: REG_DWORD][Value: 1][BitMask: 0x3f]
+			AutoPlayAutoRunMotW Score: 100.00%	[ 6 / 6 ]
+
+			CredentialAndLSAProtection
+				SOFTWARE\Policies\Microsoft\Windows\CredentialsDelegation\AllowProtectedCreds
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\System\AllowCustomSSPsAPs
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\System\RunAsPPL
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			CredentialAndLSAProtection Score: 0.00%	[ 0 / 3 ]
+
+			CryptographyAndTLS
+				SOFTWARE\Microsoft\Cryptography\Wintrust\Config\EnableCertPaddingCheck
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Cryptography\ForceKeyProtection
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Wow6432Node\Microsoft\Cryptography\Wintrust\Config\EnableCertPaddingCheck
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			CryptographyAndTLS Score: 0.00%	[ 0 / 3 ]
+
+			EventLoggingAndAudit
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\Audit\ProcessCreationIncludeCmdLine_Enabled
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\EnableRemoteRpcAccessRestrictions
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\RpcAccess_Remote_Setting
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\Application\MaxSize
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\Application\Retention
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\Security\MaxSize
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\Security\Retention
+					[Value: <UNDEFINED>][BitMask: 0x50]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\Setup\MaxSize
+					[Value: <UNDEFINED>][BitMask: 0x50]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\Setup\Retention
+					[Value: <UNDEFINED>][BitMask: 0x150]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\System\MaxSize
+					[Value: <UNDEFINED>][BitMask: 0x150]
+				SOFTWARE\Policies\Microsoft\Windows\EventLog\System\Retention
+					[Value: <UNDEFINED>][BitMask: 0x550]
+				SYSTEM\CurrentControlSet\Services\Eventlog\Security\WarningLevel
+					[Value: <UNDEFINED>][BitMask: 0x550]
+			EventLoggingAndAudit Score: 33.33%	[ 4 / 12 ]
+
+			ExploitAndKernelMitigations
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\ProhibitDynamicCodeInWinlogon
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\RequireMicrosoftSignedCodeInWinlogon
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\DeviceGuard\ConfigureKernelShadowStacksLaunchPolicy
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\DeviceGuard\HVCIMATRequired
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\DeviceGuard\RequirePlatformSecurityFeatures
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Explorer\NoDataExecutionPrevention
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Explorer\NoHeapTerminationOnCorruption
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Kernel DMA Protection\DeviceEnumerationPolicy
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\MitigationOptions\MitigationOptions_FontBocking
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			ExploitAndKernelMitigations Score: 0.00%	[ 0 / 9 ]
+
+			GroupPolicy
+				SOFTWARE\Policies\Microsoft\Windows\Group Policy\{35378EAC-683F-11D2-A89A-00C04FBBCFA2}\NoBackgroundPolicy
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Group Policy\{35378EAC-683F-11D2-A89A-00C04FBBCFA2}\NoGPOListChanges
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Group Policy\{827D319E-6EAC-11D2-A4EA-00C04F79F83A}\NoBackgroundPolicy
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Group Policy\{827D319E-6EAC-11D2-A4EA-00C04F79F83A}\NoGPOListChanges
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			GroupPolicy Score: 0.00%	[ 0 / 4 ]
+
+			InteractiveLogonAndLockScreen
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\CredUI\EnumerateAdministrators
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\DisableAutomaticRestartSignOn
+					[Type: REG_DWORD][Value: 1][BitMask: 0x4]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\DisableCAD
+					[Type: REG_DWORD][Value: 0][BitMask: 0xc]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\DontDisplayLastUserName
+					[Type: REG_DWORD][Value: 0][BitMask: 0xc]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\InactivityTimeoutSecs
+					[Value: <UNDEFINED>][BitMask: 0xc]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\LegalNoticeCaption
+					[Type: REG_SZ][Value: ][BitMask: 0xc]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\LegalNoticeText
+					[Type: REG_SZ][Value: ][BitMask: 0xc]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\ShutdownWithoutLogon
+					[Type: REG_DWORD][Value: 0][BitMask: 0x10c]
+				SOFTWARE\Microsoft\Windows NT\CurrentVersion\WinLogon\PasswordExpiryWarning
+					[Type: REG_DWORD][Value: 5][BitMask: 0x10c]
+				SOFTWARE\Microsoft\Windows NT\CurrentVersion\WinLogon\ScRemoveOption
+					[Type: REG_SZ][Value: 0][BitMask: 0x10c]
+				SOFTWARE\Policies\Microsoft\Windows\CredUI\DisablePasswordReveal
+					[Value: <UNDEFINED>][BitMask: 0x10c]
+				SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreenCamera
+					[Value: <UNDEFINED>][BitMask: 0x10c]
+				SOFTWARE\Policies\Microsoft\Windows\Personalization\NoLockScreenSlideshow
+					[Value: <UNDEFINED>][BitMask: 0x10c]
+				SOFTWARE\Policies\Microsoft\Windows\System\BlockUserFromShowingAccountDetailsOnSignin
+					[Value: <UNDEFINED>][BitMask: 0x10c]
+				SOFTWARE\Policies\Microsoft\Windows\System\DisableLockScreenAppNotifications
+					[Value: <UNDEFINED>][BitMask: 0x10c]
+				SOFTWARE\Policies\Microsoft\Windows\System\DontDisplayNetworkSelectionUI
+					[Value: <UNDEFINED>][BitMask: 0x10c]
+			InteractiveLogonAndLockScreen Score: 18.75%	[ 3 / 16 ]
+
+			MiscHardening
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableMPR
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows NT\CurrentVersion\Setup\RecoveryConsole\SetCommand
+					[Type: REG_DWORD][Value: 0][BitMask: 0x2]
+				SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\AllocateDASD
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Internet Explorer\Main\DisableInternetExplorerLaunchViaCOM
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Windows\DeliveryOptimization\DODownloadMode
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Windows\Safer\CodeIdentifiers\AuthenticodeEnabled
+					[Type: REG_DWORD][Value: 0][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Windows\System\EnableCdp
+					[Type: REG_DWORD][Value: 1][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Windows\Windows Search\AllowIndexingEncryptedStoresOrItems
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Windows NT\Rpc\EnableAuthEpResolution
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SOFTWARE\Policies\Microsoft\Windows NT\Rpc\RestrictRemoteClients
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SYSTEM\CurrentControlSet\Policies\NtfsEncryptPagingFile
+					[Value: <UNDEFINED>][BitMask: 0x2]
+				SYSTEM\CurrentControlSet\Services\Wsearch\Start
+					[Type: REG_DWORD][Value: 4][BitMask: 0x80002]
+			MiscHardening Score: 16.66%	[ 2 / 12 ]
+
+			Networking
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\DisableProxyAuthenticationSchemes
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Internet Settings\WinHttp\DisableWpad
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Netlogon\Parameters\BlockNetbiosDiscovery
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\W32Time\TimeProviders\NtpClient\Enabled
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\DNSClient\EnableMulticast
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\DNSClient\EnableNetbios
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Network Connections\NC_AllowNetBridge_NLA
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Network Connections\NC_ShowSharedAccessUI
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\WcmSvc\GroupPolicy\fMinimizeConnections
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\HTTP\Parameters\DisableUnprivilegedLoopback
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\NetBT\Parameters\NodeType
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\DisableIPSourceRouting
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\EnableICMPRedirect
+					[Type: REG_DWORD][Value: 1][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\IPv6DisableIPSourceRouting
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\IPv6EnableICMPRedirect
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			Networking Score: 0.00%	[ 0 / 15 ]
+
+			NTLMLess
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NTLM\Parameters\BlockAll
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NTLM\Parameters\BlockDomainAccountSSO
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NTLM\Parameters\BlockDomainControllerAuth
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\NTLM\Parameters\LogEnhancedAuditEvents
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\Kerberos\Parameters\DisableIAKerb
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\Kerberos\Parameters\DisableLocalKDC
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Control\Lsa\Kerberos\Parameters\NoGPOListChanges
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			NTLMLess Score: 0.00%	[ 0 / 7 ]
+
+			Powershell
+				SOFTWARE\Policies\Microsoft\Windows\PowerShell\ScriptBlockLogging\EnableScriptBlockLogging
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			Powershell Score: 0.00%	[ 0 / 1 ]
+
+			Printing
+				SOFTWARE\Policies\Microsoft\Windows\Device Metadata\PreventDeviceMetadataFromNetwork
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Printers\DisableHTTPPrinting
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Printers\DisableWebPnPDownload
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Printers\PointAndPrint\RestrictDriverInstallationToAdministrators
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Printers\WPP\WindowsProtectedPrintGroupPolicyState
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			Printing Score: 0.00%	[ 0 / 5 ]
+
+			PrivacyAndTelemetry
+				SOFTWARE\Policies\Microsoft\InputPersonalization\AllowInputPersonalization
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			PrivacyAndTelemetry Score: 0.00%	[ 0 / 1 ]
+
+			RemoteDesktop
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\DeleteTempDirsOnExit
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\DisablePasswordSaving
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\fAllowToGetHelp
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\fAllowUnsolicited
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\fDisableCdm
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\fEncryptRPCTraffic
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\fPromptForPassword
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\MinEncryptionLevel
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\PerSessionTempDir
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\SecurityLayer
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services\UserAuthentication
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			RemoteDesktop Score: 0.00%	[ 0 / 11 ]
+
+			RemoteManagement
+				SOFTWARE\Policies\Microsoft\Windows\WinRM\Client\AllowBasic
+					[Type: REG_DWORD][Value: 0][BitMask: 0x1]
+				SOFTWARE\Policies\Microsoft\Windows\WinRM\Client\AllowDigest
+					[Type: REG_DWORD][Value: 0][BitMask: 0x3]
+				SOFTWARE\Policies\Microsoft\Windows\WinRM\Client\AllowUnencryptedTraffic
+					[Type: REG_DWORD][Value: 0][BitMask: 0x7]
+				SOFTWARE\Policies\Microsoft\Windows\WinRM\Service\AllowBasic
+					[Type: REG_DWORD][Value: 0][BitMask: 0x17]
+				SOFTWARE\Policies\Microsoft\Windows\WinRM\Service\AllowUnencryptedTraffic
+					[Type: REG_DWORD][Value: 0][BitMask: 0x37]
+				SOFTWARE\Policies\Microsoft\Windows\WinRM\Service\DisableRunAs
+					[Type: REG_DWORD][Value: 1][BitMask: 0x77]
+			RemoteManagement Score: 100.00%	[ 6 / 6 ]
+
+			SmartScreen
+				SOFTWARE\Policies\Microsoft\Windows\System\EnableSmartScreen
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\System\ShellSmartScreenLevel
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			SmartScreen Score: 0.00%	[ 0 / 2 ]
+
+			SMBAndFileSharing
+				SOFTWARE\Policies\Microsoft\Windows\Bowser\EnableMailslots
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanServer\AuditClientDoesNotSupportEncryption
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanServer\AuditClientDoesNotSupportSigning
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanServer\AuditInsecureGuestLogon
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanServer\EnableAuthRateLimiter
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanServer\InvalidAuthenticationDelayTimeInMs
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanServer\MinSmb2Dialect
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation\AllowInsecureGuestAuth
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation\AuditInsecureGuestLogon
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation\AuditServerDoesNotSupportEncryption
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation\AuditServerDoesNotSupportSigning
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation\MinSmb2Dialect
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\LanmanWorkstation\RequireEncryption
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\NetworkProvider\EnableMailslots
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters\EnableSecuritySignature
+					[Type: REG_DWORD][Value: 1][BitMask: 0x10000]
+				SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters\EncryptData
+					[Value: <UNDEFINED>][BitMask: 0x10000]
+				SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters\RequireSecuritySignature
+					[Type: REG_DWORD][Value: 1][BitMask: 0x90000]
+				SYSTEM\CurrentControlSet\Services\LanmanServer\Parameters\SmbServerNameHardeningLevel
+					[Value: <UNDEFINED>][BitMask: 0x90000]
+				SYSTEM\CurrentControlSet\Services\LanmanWorkstation\Parameters\RequireSecuritySignature
+					[Value: <UNDEFINED>][BitMask: 0x90000]
+			SMBAndFileSharing Score: 10.52%	[ 2 / 19 ]
+
+			UserAccountControl
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\ConsentPromptBehaviorAdmin
+					[Type: REG_DWORD][Value: 5][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\ConsentPromptBehaviorUser
+					[Type: REG_DWORD][Value: 3][BitMask: 0x0]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableInstallerDetection
+					[Type: REG_DWORD][Value: 1][BitMask: 0x4]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableLUA
+					[Type: REG_DWORD][Value: 1][BitMask: 0xc]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableSecureUIAPaths
+					[Type: REG_DWORD][Value: 1][BitMask: 0x1c]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableUIADesktopToggle
+					[Type: REG_DWORD][Value: 0][BitMask: 0x3c]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\EnableVirtualization
+					[Type: REG_DWORD][Value: 1][BitMask: 0x7c]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\FilterAdministratorToken
+					[Value: <UNDEFINED>][BitMask: 0x7c]
+				SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System\PromptOnSecureDesktop
+					[Type: REG_DWORD][Value: 1][BitMask: 0x27c]
+			UserAccountControl Score: 66.66%	[ 6 / 9 ]
+
+			WindowsFirewall
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\AllowLocalIPsecPolicyMerge
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\AllowLocalPolicyMerge
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\DefaultInboundAction
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\DefaultOutboundAction
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\DisableNotifications
+					[Type: REG_DWORD][Value: 1][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\DisableUnicastResponsesToMulticastBroadcast
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\Logging\LogDroppedPackets
+					[Type: REG_DWORD][Value: 0][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\Logging\LogFilePath
+					[Type: REG_SZ][Value: C:\WINDOWS\system32\LogFiles\Firewall\pfirewall.log][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\Logging\LogFileSize
+					[Type: REG_DWORD][Value: 4096][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\DomainProfile\Logging\LogSuccessfulConnections
+					[Type: REG_DWORD][Value: 0][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\AllowLocalIPsecPolicyMerge
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\AllowLocalPolicyMerge
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\DefaultInboundAction
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\DefaultOutboundAction
+					[Value: <UNDEFINED>][BitMask: 0x10]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\DisableNotifications
+					[Type: REG_DWORD][Value: 1][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\DisableUnicastResponsesToMulticastBroadcast
+					[Value: <UNDEFINED>][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\Logging\LogDroppedPackets
+					[Type: REG_DWORD][Value: 0][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\Logging\LogFilePath
+					[Type: REG_SZ][Value: C:\WINDOWS\system32\LogFiles\Firewall\pfirewall.log][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\Logging\LogFileSize
+					[Type: REG_DWORD][Value: 4096][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\PublicProfile\Logging\LogSuccessfulConnections
+					[Type: REG_DWORD][Value: 0][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\AllowLocalIPsecPolicyMerge
+					[Value: <UNDEFINED>][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\AllowLocalPolicyMerge
+					[Value: <UNDEFINED>][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\DefaultInboundAction
+					[Value: <UNDEFINED>][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\DefaultOutboundAction
+					[Value: <UNDEFINED>][BitMask: 0x8010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\DisableNotifications
+					[Type: REG_DWORD][Value: 1][BitMask: 0x4008010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\DisableUnicastResponsesToMulticastBroadcast
+					[Value: <UNDEFINED>][BitMask: 0x4008010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\Logging\LogDroppedPackets
+					[Type: REG_DWORD][Value: 0][BitMask: 0x4008010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\Logging\LogFilePath
+					[Type: REG_SZ][Value: C:\WINDOWS\system32\LogFiles\Firewall\pfirewall.log][BitMask: 0x4008010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\Logging\LogFileSize
+					[Type: REG_DWORD][Value: 4096][BitMask: 0x4008010]
+				SYSTEM\CurrentControlSet\Services\SharedAccess\Parameters\FirewallPolicy\StandardProfile\Logging\LogSuccessfulConnections
+					[Type: REG_DWORD][Value: 0][BitMask: 0x4008010]
+			WindowsFirewall Score: 10.00%	[ 3 / 30 ]
+
+			WindowsInstaller
+				SOFTWARE\Policies\Microsoft\Windows\Installer\AlwaysInstallElevated
+					[Value: <UNDEFINED>][BitMask: 0x0]
+				SOFTWARE\Policies\Microsoft\Windows\Installer\EnableUserControl
+					[Value: <UNDEFINED>][BitMask: 0x0]
+			WindowsInstaller Score: 0.00%	[ 0 / 2 ]
+
+			SAMPolicy
+				Account lockout duration
+					[value: 30][[BitMask: 0x0]]
+				Account lockout threshold
+					[value: 0][[BitMask: 0x0]]
+				Account lockout reset
+					[value: 30][[BitMask: 0x0]]
+				Allow Administrator lockout
+					[value: FALSE][[BitMask: 0x0]]
+				Enforce password history
+					[value: 24][[BitMask: 0x10]]
+				Minimum password length
+					[value: 7][[BitMask: 0x10]]
+				Password must meet complexity requirements
+					[value: TRUE][[BitMask: 0x110]]
+			SAMPolicy Score: 28.57%	[ 2 / 7 ]
+
+Summary
+
+	AuditPolicy Score:                     0.00% [   0 /  17 ] [Bits: 0x0000000000000000]
+	LSAPolicy Score:                       7.69% [   1 /  13 ] [Bits: 0x0000000000000080]
+	AppCompat Score:                       0.00% [   0 /   8 ] [Bits: 0x0000000000000000]
+	AuthenticationAndCredentials Score:    0.00% [   0 /  19 ] [Bits: 0x0000000000000000]
+	AutoPlayAutoRunMotW Score:           100.00% [   6 /   6 ] [Bits: 0x000000000000003f]
+	CredentialAndLSAProtection Score:      0.00% [   0 /   3 ] [Bits: 0x0000000000000000]
+	CryptographyAndTLS Score:              0.00% [   0 /   3 ] [Bits: 0x0000000000000000]
+	EventLoggingAndAudit Score:           33.33% [   4 /  12 ] [Bits: 0x0000000000000550]
+	ExploitAndKernelMitigations Score:     0.00% [   0 /   9 ] [Bits: 0x0000000000000000]
+	GroupPolicy Score:                     0.00% [   0 /   4 ] [Bits: 0x0000000000000000]
+	InteractiveLogonAndLockScreen Score:  18.75% [   3 /  16 ] [Bits: 0x000000000000010c]
+	MiscHardening Score:                  16.66% [   2 /  12 ] [Bits: 0x0000000000080002]
+	Networking Score:                      0.00% [   0 /  15 ] [Bits: 0x0000000000000000]
+	NTLMLess Score:                        0.00% [   0 /   7 ] [Bits: 0x0000000000000000]
+	Powershell Score:                      0.00% [   0 /   1 ] [Bits: 0x0000000000000000]
+	Printing Score:                        0.00% [   0 /   5 ] [Bits: 0x0000000000000000]
+	PrivacyAndTelemetry Score:             0.00% [   0 /   1 ] [Bits: 0x0000000000000000]
+	RemoteDesktop Score:                   0.00% [   0 /  11 ] [Bits: 0x0000000000000000]
+	RemoteManagement Score:              100.00% [   6 /   6 ] [Bits: 0x0000000000000077]
+	SmartScreen Score:                     0.00% [   0 /   2 ] [Bits: 0x0000000000000000]
+	SMBAndFileSharing Score:              10.52% [   2 /  19 ] [Bits: 0x0000000000090000]
+	UserAccountControl Score:             66.66% [   6 /   9 ] [Bits: 0x000000000000027c]
+	WindowsFirewall Score:                10.00% [   3 /  30 ] [Bits: 0x0000000004008010]
+	WindowsInstaller Score:                0.00% [   0 /   2 ] [Bits: 0x0000000000000000]
+	SAMPolicy Score:                      28.57% [   2 /   7 ] [Bits: 0x0000000000000110]
+
+	Overall Score:                        14.76% [  35 / 237 ]
+
+

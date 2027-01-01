@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a problem with ADInternals HardenCheck
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to file a bug. **Do not paste real server, domain or account names, IP addresses, logs or reports from a production environment** - replace the names first. Do not attach Microsoft files.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: About page.
+      placeholder: "2.9.1"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version where the app runs, and the version and build of the server it reads.
+      placeholder: "App on Windows 11, server is Windows Server 2025 build 26100"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Page and buttons, with replaced names.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error message or App console lines (redacted)
+      render: text
