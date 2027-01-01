@@ -1,0 +1,19 @@
+{
+    "version": "2.9.1",
+    "description": "Hardening score, client impact check and step-by-step GPO rollout for Windows Server domain controllers.",
+    "homepage": "https://github.com/adinternalshub/ADHardenCheck",
+    "license": "MIT",
+    "url": "https://github.com/adinternalshub/ADHardenCheck/releases/download/v2.9.1/ADHardenCheck.exe",
+    "hash": "df3f0e82ce7b9e277033172b37d29f304dee26d953adc295ac540cd62437c005",
+    "bin": "ADHardenCheck.exe",
+    "shortcuts": [
+        [
+            "ADHardenCheck.exe",
+            "ADInternals HardenCheck"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/adinternalshub/ADHardenCheck/releases/download/v$version/ADHardenCheck.exe"
+    }
+}
