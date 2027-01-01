@@ -201,7 +201,7 @@ tests\run-tests.cmd
 ```
 
 The output is `ADHardenCheck.exe`. The GitHub workflow in [.github/workflows/build.yml](.github/workflows/build.yml) runs the same two
-scripts, and attaches the exe to each release.
+scripts. For a version tag it also signs the build record of the exe that the release offers.
 
 ## Project layout
 

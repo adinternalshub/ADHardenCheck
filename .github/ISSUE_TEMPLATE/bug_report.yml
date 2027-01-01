@@ -11,7 +11,7 @@ body:
     attributes:
       label: Version
       description: About page.
-      placeholder: "2.9.1"
+      placeholder: "2.9.2"
     validations:
       required: true
   - type: input

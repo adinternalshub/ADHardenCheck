@@ -3,8 +3,8 @@
 All notable changes to this project are documented here. This project adheres to
 [Semantic Versioning](https://semver.org/).
 
-## [2.9.1] - 2027-01-01
-First public release.
+## [2.9.2] - 2027-01-01
+First public release. It replaces 2.9.1, which was online for a short time and has the same functions.
 
 ### Added
 - How-to guides, with a new one: **run Microsoft's tool on Windows Server 2025** - which files to fetch, where to copy them, how to run

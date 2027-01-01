@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version folder under packaging/winget (for example 2.9.1)'
+        description: 'Version folder under packaging/winget (for example 2.9.2)'
         required: true
-        default: '2.9.1'
+        default: '2.9.2'
 
 permissions:
   contents: read

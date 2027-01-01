@@ -14,7 +14,7 @@ namespace ADHardenCheck
     {
         public const string Name = "ADInternals HardenCheck";
         public const string Exe = "ADHardenCheck.exe";
-        public const string Version = "2.9.1";
+        public const string Version = "2.9.2";
         public const string Tagline = "Evaluate, harden and monitor Windows Server 2028 and 2025";
         public const string Author = "Jinish Kunjilikkattil";
         public const string AuthorRole = "Active Directory Engineer & Researcher";

@@ -25,6 +25,8 @@ Until then, treat a file that claims to be signed by this project as suspicious.
 
 - Every release file is built by GitHub Actions ([`build.yml`](.github/workflows/build.yml)) from a tag in this public repository, with the
   .NET Framework compiler that ships with Windows. Release files are never built or signed on a personal computer.
+- The maintainer publishes exactly those files with [`publish-release.ps1`](packaging/publish-release.ps1), which checks their hash and
+  build attestation first.
 - All automated checks must pass before anything is published.
 - Only files built from this repository's source are released. No third-party or Microsoft binaries are included.
 
